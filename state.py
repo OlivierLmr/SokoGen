@@ -577,7 +577,7 @@ def interactive_explore(root) :
 def mcts() :
     global best_scored
 
-    (width, height) = (7,10)
+    (width, height) = (5,5) # (7,10)
     tiles = ['#'] * (width * height)
     board = Board(width, height, tiles, [], None)
     print(board)
